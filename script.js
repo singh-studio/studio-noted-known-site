@@ -1,7 +1,7 @@
 // Store badges. To put a store live, change its `live: false` to `live: true`. That one word is all it takes.
 // While a store is not live its badge shows dimmed, with "Coming soon" under it, and is not a link.
 const STORES = {
-  appStore: { live: false, url: 'https://apps.apple.com/app/id6766800274' },
+  appStore: { live: true, url: 'https://apps.apple.com/app/id6766800274' },
   googlePlay: { live: false, url: 'https://play.google.com/store/apps/details?id=com.singhstudio.littlethings' },
 };
 
