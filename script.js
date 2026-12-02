@@ -1,22 +1,6 @@
-// Store badges. To put a store live, change its `live: false` to `live: true`. That one word is all it takes.
-// While a store is not live its badge shows dimmed, with "Coming soon" under it, and is not a link.
-const STORES = {
-  appStore: { live: true, url: 'https://apps.apple.com/app/id6766800274' },
-  googlePlay: { live: false, url: 'https://play.google.com/store/apps/details?id=com.singhstudio.littlethings' },
-};
-
+// Store badge. The App Store link is already in the HTML; this renders the same markup so the two always match.
 (function renderStores() {
-  var badges = [
-    { key: 'appStore', img: '<img src="assets/badge-app-store.svg" width="120" height="40" alt="', link: 'Download Noted &amp; Known on the App Store', off: 'App Store' },
-    { key: 'googlePlay', img: '<img class="gp" src="assets/badge-google-play.png" width="646" height="250" alt="', link: 'Get Noted &amp; Known on Google Play', off: 'Google Play' }
-  ];
-  var html = badges.map(function (b) {
-    var s = STORES[b.key];
-    if (s && s.live) {
-      return '<div class="store-item"><a class="badge" href="' + s.url + '" aria-label="' + b.link + '">' + b.img + '"></a></div>';
-    }
-    return '<div class="store-item"><span class="badge is-off">' + b.img + b.off + '"></span><span class="soon">Coming soon</span></div>';
-  }).join('');
+  var html = '<div class="store-item"><a class="badge" href="https://apps.apple.com/app/id6766800274" aria-label="Download Noted &amp; Known on the App Store"><img src="assets/badge-app-store.svg" width="120" height="40" alt=""></a></div>';
   Array.prototype.forEach.call(document.querySelectorAll('[data-store-cta]'), function (el) { el.innerHTML = html; });
 })();
 

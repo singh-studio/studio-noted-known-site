@@ -137,6 +137,7 @@ html.static .mark path { opacity: 1 !important; animation: none !important; }
 .foot .in { display: flex; flex-wrap: wrap; gap: 20px 48px; align-items: center; justify-content: space-between; }
 .foot p { margin: 0; }
 .foot .marks { flex-basis: 100%; font-size: 14px; line-height: 1.5; color: var(--mid); max-width: 52em; }
+.foot .more { flex-basis: 100%; font-size: 17px; line-height: 1.6; max-width: 52em; }
 .foot nav { display: flex; gap: 0 28px; flex-wrap: wrap; }
 .foot nav a { display: inline-flex; min-height: 48px; align-items: center; }
 
@@ -360,3 +361,7 @@ html.static .tp img { transition: none; }
 html.static .pop, html.static .w, html.static .tile.cut, html.static .tile .phone, html.static .chips li { opacity: 1 !important; animation: none !important; }
 html.static .shape .v1, html.static .shape .v2, html.static .edge .e1, html.static .edge .e2 { opacity: 0 !important; animation: none !important; }
 html.static .shape .v3, html.static .edge .e3 { opacity: 1 !important; animation: none !important; }
+
+/* guide pages: one phone screen in the text column, and the store badge */
+.doc .shot { width: min(100%, 300px); margin: 32px 0; }
+.doc .stores { margin: 20px 0 8px; }
